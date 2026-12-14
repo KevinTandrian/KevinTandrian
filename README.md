@@ -1,8 +1,8 @@
 - 👋 Hi, I’m @KevinTandrian
 - 👀 I’m interested in web developer 
-- 🌱 I’m currently learning java
-- 💞️ I’m looking to collaborate on 
-- 📫 How to reach me ...
+- 🌱 I’m currently learning TypeScript and RUST
+- 💞️ I’m looking to collaborate on any Developer
+- 📫 How to reach me email kevintandrian9@gmail.com
 
 <!---
 KevinTandrian/KevinTandrian is a ✨ special ✨ repository because its `README.md` (this file) appears on your GitHub profile.
